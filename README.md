@@ -1,5 +1,7 @@
 # Mini-Courier Planner
 
+NAME: CHAITANYA PAL
+
 **Course:** Design & Analysis of Algorithms (ETCCDA302)  
 **Project:** Mini-Courier Planner  
 **Language:** Python 3.10+  
@@ -75,5 +77,4 @@ Let n be number of parcels, W be capacity in integer weight units, V graph verti
 - Add delivery time windows, multiple vehicles, fuel cost, and capacity dimensions.
 - Add input validation and a graphical interface for operational use.
 
-## Academic note
-This is a working prototype and a learning aid. Review the algorithms, run the code yourself, update the sample data if required by your lab syllabus, and be ready to explain every function during the viva.
+
