@@ -1,0 +1,9 @@
+
+Runtime benchmark (milliseconds; machine-dependent)
+n	Merge Sort	Knapsack DP	Dijkstra
+10	0.0211		0.0610		0.0252
+20	0.0277		0.1045		0.0126
+40	0.0588		0.3094		0.0234
+80	0.1551		0.4002		0.0452
+120	0.2166		0.6250		0.0620
+Benchmark saved to /mnt/data/Mini_Courier_Planner/results/runtime_benchmark.csv

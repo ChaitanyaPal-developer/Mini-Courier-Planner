@@ -1,0 +1,273 @@
+{
+  "vehicle_capacity_kg": 15,
+  "sorted_parcels": [
+    {
+      "id": "P102",
+      "deadline": 1,
+      "priority": 8,
+      "weight": 4,
+      "value": 80,
+      "destination": "B"
+    },
+    {
+      "id": "P106",
+      "deadline": 1,
+      "priority": 6,
+      "weight": 2,
+      "value": 60,
+      "destination": "F"
+    },
+    {
+      "id": "P101",
+      "deadline": 2,
+      "priority": 10,
+      "weight": 5,
+      "value": 90,
+      "destination": "A"
+    },
+    {
+      "id": "P104",
+      "deadline": 2,
+      "priority": 9,
+      "weight": 3,
+      "value": 85,
+      "destination": "D"
+    },
+    {
+      "id": "P103",
+      "deadline": 3,
+      "priority": 7,
+      "weight": 6,
+      "value": 70,
+      "destination": "C"
+    },
+    {
+      "id": "P105",
+      "deadline": 4,
+      "priority": 5,
+      "weight": 7,
+      "value": 50,
+      "destination": "E"
+    }
+  ],
+  "selected_parcels": [
+    {
+      "id": "P102",
+      "deadline": 1,
+      "priority": 8,
+      "weight": 4,
+      "value": 80,
+      "destination": "B"
+    },
+    {
+      "id": "P106",
+      "deadline": 1,
+      "priority": 6,
+      "weight": 2,
+      "value": 60,
+      "destination": "F"
+    },
+    {
+      "id": "P101",
+      "deadline": 2,
+      "priority": 10,
+      "weight": 5,
+      "value": 90,
+      "destination": "A"
+    },
+    {
+      "id": "P104",
+      "deadline": 2,
+      "priority": 9,
+      "weight": 3,
+      "value": 85,
+      "destination": "D"
+    }
+  ],
+  "total_selected_weight_kg": 14,
+  "knapsack_total_value": 315,
+  "delivery_route": [
+    "Depot",
+    "A",
+    "D",
+    "F",
+    "B",
+    "Depot"
+  ],
+  "route_distance_km": 19,
+  "route_legs": [
+    {
+      "from": "Depot",
+      "to": "A",
+      "distance_km": 4,
+      "shortest_path": [
+        "Depot",
+        "A"
+      ]
+    },
+    {
+      "from": "A",
+      "to": "D",
+      "distance_km": 2,
+      "shortest_path": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "distance_km": 4,
+      "shortest_path": [
+        "D",
+        "F"
+      ]
+    },
+    {
+      "from": "F",
+      "to": "B",
+      "distance_km": 3,
+      "shortest_path": [
+        "F",
+        "B"
+      ]
+    },
+    {
+      "from": "B",
+      "to": "Depot",
+      "distance_km": 6,
+      "shortest_path": [
+        "B",
+        "Depot"
+      ]
+    }
+  ],
+  "dp_table": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      80,
+      80,
+      80,
+      80,
+      80,
+      80,
+      80,
+      80,
+      80,
+      80,
+      80,
+      80
+    ],
+    [
+      0,
+      0,
+      60,
+      60,
+      80,
+      80,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    [
+      0,
+      0,
+      60,
+      60,
+      80,
+      90,
+      140,
+      150,
+      150,
+      170,
+      170,
+      230,
+      230,
+      230,
+      230,
+      230
+    ],
+    [
+      0,
+      0,
+      60,
+      85,
+      85,
+      145,
+      145,
+      165,
+      175,
+      225,
+      235,
+      235,
+      255,
+      255,
+      315,
+      315
+    ],
+    [
+      0,
+      0,
+      60,
+      85,
+      85,
+      145,
+      145,
+      165,
+      175,
+      225,
+      235,
+      235,
+      255,
+      255,
+      315,
+      315
+    ],
+    [
+      0,
+      0,
+      60,
+      85,
+      85,
+      145,
+      145,
+      165,
+      175,
+      225,
+      235,
+      235,
+      255,
+      255,
+      315,
+      315
+    ]
+  ]
+}

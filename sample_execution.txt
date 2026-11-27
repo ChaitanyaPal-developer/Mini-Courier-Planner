@@ -1,0 +1,30 @@
+
+==================================================================
+             MINI-COURIER PLANNER - EXECUTION REPORT
+==================================================================
+Vehicle capacity : 15 kg
+
+1) PARCEL PRIORITIZATION (Merge Sort)
+  P102 | deadline  1 | priority 8 | 4 kg | B
+  P106 | deadline  1 | priority 6 | 2 kg | F
+  P101 | deadline  2 | priority 10 | 5 kg | A
+  P104 | deadline  2 | priority 9 | 3 kg | D
+  P103 | deadline  3 | priority 7 | 6 kg | C
+  P105 | deadline  4 | priority 5 | 7 kg | E
+
+2) OPTIMAL PACKING (0/1 Knapsack DP)
+Selected parcels: P102, P106, P101, P104
+Total weight: 14 kg
+Maximum value: 315
+
+3) DELIVERY ROUTE (Dijkstra + Nearest Neighbour)
+Depot -> A -> D -> F -> B -> Depot
+  Depot to A: 4 km [path: Depot -> A]
+  A to D: 2 km [path: A -> D]
+  D to F: 4 km [path: D -> F]
+  F to B: 3 km [path: F -> B]
+  B to Depot: 6 km [path: B -> Depot]
+Total tour distance (including return): 19 km
+
+Result saved to results/latest_result.json
+==================================================================
